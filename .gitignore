@@ -1,0 +1,89 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+
+**pycache**/
+_.py[cod]
+_.pyo
+_.pyd
+.Python
+_.egg
+\*.egg-info/
+dist/
+build/
+.eggs/
+
+# ─── Jupyter Notebooks ────────────────────────────────────────────────────────
+
+.ipynb_checkpoints/
+\*/.ipynb_checkpoints/
+
+# ─── Virtual environments ─────────────────────────────────────────────────────
+
+.env
+.venv
+env/
+venv/
+windforecast/
+
+# ─── Large data files ─────────────────────────────────────────────────────────
+
+# ERA5 numpy files (very large — 700MB+ each)
+
+data/
+_.npy
+_.nc
+_.hdf5
+_.h5
+
+# HRES GRIB2 files (50MB+ each)
+
+_.grib2
+_.grib
+_.idx
+_.index
+
+# ─── Trained model weights ────────────────────────────────────────────────────
+
+models/
+_.pt
+_.pth
+_.chk
+_.ckpt
+
+# ─── CDS API key (NEVER commit this) ──────────────────────────────────────────
+
+.cdsapirc
+\*.cdsapirc
+
+# ─── IDE and editor files ─────────────────────────────────────────────────────
+
+.vscode/
+.idea/
+_.swp
+_.swo
+\*~
+
+# ─── OS files ─────────────────────────────────────────────────────────────────
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+
+\*.log
+logs/
+
+# ─── Temporary files ──────────────────────────────────────────────────────────
+
+tmp/
+temp/
+\*.tmp
+
+# ─── Results plots (optional — comment out if you want to share plots) ────────
+
+# results/
+
+# ─── MF-WPN cloned repo data (large files inside) ────────────────────────────
+
+MF-WPN/data/
+MF-WPN/chkfile/

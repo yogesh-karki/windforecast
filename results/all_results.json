@@ -1,0 +1,38 @@
+{
+  "persistence": {
+    "model": "Persistence (1hr lag)",
+    "MAE": 0.4793767485433334,
+    "RMSE": 0.6784811269548553,
+    "Bias": -0.00018033925466303066,
+    "R2": 0.9498797455922793
+  },
+  "raw_hres": {
+    "model": "Raw HRES (6hr forecast)",
+    "MAE": 3.612269506476012,
+    "RMSE": 4.186921749401173,
+    "Bias": 3.067734363387713,
+    "R2": -1.6487483886791012
+  },
+  "ridge": {
+    "model": "Ridge Regression Correction",
+    "MAE": 2.6481456490657242,
+    "RMSE": 3.189363099578769,
+    "Bias": -1.258013851668121,
+    "R2": 0.023060026659613264
+  },
+  "convlstm": {
+    "Model": "ConvLSTM Corrected",
+    "MAE": 0.2917886716886736,
+    "RMSE": 0.41583573096640974,
+    "Bias": 0.01506725424728486,
+    "R2": 0.9826096555734617
+  },
+  "terrain": {
+    "flat_improvement_pct": 89.9,
+    "complex_improvement_pct": 90.06,
+    "hres_flat_mae": 3.3462,
+    "hres_complex_mae": 2.6837,
+    "conv_flat_mae": 0.3379,
+    "conv_complex_mae": 0.2667
+  }
+}
