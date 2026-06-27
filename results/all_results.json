@@ -61,5 +61,41 @@
       "mae_increase": 0.0072,
       "pct_increase": 2.48
     }
+  },
+  "seasonal_4way": {
+    "Winter": {
+      "raw_hres_mae": 2.7102,
+      "convlstm_mae": 0.2894,
+      "improvement_pct": 89.32
+    },
+    "Spring": {
+      "raw_hres_mae": 3.228,
+      "convlstm_mae": 0.373,
+      "improvement_pct": 88.45
+    },
+    "Summer": {
+      "raw_hres_mae": 2.3087,
+      "convlstm_mae": 0.3791,
+      "improvement_pct": 83.58
+    },
+    "Autumn": {
+      "raw_hres_mae": 2.8304,
+      "convlstm_mae": 0.3167,
+      "improvement_pct": 88.81
+    }
+  },
+  "direct_vs_correction": {
+    "direct_prediction": {
+      "MAE": 0.2939,
+      "RMSE": 0.4164,
+      "Bias": 0.0361,
+      "R2": 0.9826
+    },
+    "correction": {
+      "MAE": 0.2918,
+      "RMSE": 0.4158,
+      "Bias": 0.0151,
+      "R2": 0.9826
+    }
   }
 }
