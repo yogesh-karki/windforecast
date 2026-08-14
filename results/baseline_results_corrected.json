@@ -1,0 +1,72 @@
+{
+  "persistence_1h": {
+    "model": "Persistence (1h lag)",
+    "MAE": 0.4794,
+    "RMSE": 0.6785,
+    "Bias": -0.0002,
+    "R2": 0.9499,
+    "note": "Reference only \u2014 not a fair comparison for 3h/6h models"
+  },
+  "persistence_3h": {
+    "model": "Persistence (3h lag)",
+    "MAE": 1.1046,
+    "RMSE": 1.5052,
+    "Bias": -0.0004,
+    "R2": 0.7533,
+    "note": "Correct baseline for 3h correction model"
+  },
+  "persistence_6h": {
+    "model": "Persistence (6h lag)",
+    "MAE": 1.6489,
+    "RMSE": 2.1956,
+    "Bias": -0.0009,
+    "R2": 0.4751,
+    "note": "Correct baseline for 6h correction model"
+  },
+  "raw_hres_3h": {
+    "model": "Raw HRES (3h)",
+    "MAE": 2.9396,
+    "RMSE": 3.731,
+    "Bias": 1.8406,
+    "R2": -1.4
+  },
+  "raw_hres_6h": {
+    "model": "Raw HRES (6h)",
+    "MAE": 2.9171,
+    "RMSE": 3.6785,
+    "Bias": 1.9379,
+    "R2": -1.3609
+  },
+  "ridge": {
+    "model": "Ridge Regression",
+    "MAE": 2.648,
+    "RMSE": 3.189,
+    "Bias": 0.0,
+    "R2": 0.023
+  },
+  "xgboost": {
+    "model": "XGBoost",
+    "MAE": 2.003,
+    "RMSE": 2.705,
+    "Bias": -0.109,
+    "R2": 0.297
+  },
+  "convlstm_3h": {
+    "model": "ConvLSTM Corrected (3h)",
+    "MAE": 0.3415,
+    "RMSE": 0.476,
+    "Bias": -0.17,
+    "R2": 0.9772
+  },
+  "convlstm_6h": {
+    "model": "ConvLSTM Corrected (6h)",
+    "MAE": 0.2926,
+    "RMSE": 0.4152,
+    "Bias": -0.0739,
+    "R2": 0.9827
+  },
+  "6h_vs_3h_explanation": {
+    "model_correction_correlation": 0.951597,
+    "explanation": "The model produces nearly identical corrections for 3h and 6h (r=0.952). The small MAE difference is driven by differences in the HRES baseline field, not by horizon-specific learning. This is a consequence of the single-snapshot HRES limitation."
+  }
+}

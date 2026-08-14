@@ -1,0 +1,98 @@
+{
+  "insample": {
+    "Winter": {
+      "label": "Winter",
+      "n": 1410,
+      "hres_mae": 2.6393,
+      "conv_mae": 0.2929,
+      "hres_r2": -0.2578,
+      "conv_r2": 0.9812,
+      "improvement": 88.9037
+    },
+    "Spring": {
+      "label": "Spring",
+      "n": 2208,
+      "hres_mae": 3.228,
+      "conv_mae": 0.3701,
+      "hres_r2": -0.6555,
+      "conv_r2": 0.9717,
+      "improvement": 88.5361
+    },
+    "Summer": {
+      "label": "Summer",
+      "n": 2208,
+      "hres_mae": 2.3087,
+      "conv_mae": 0.373,
+      "hres_r2": -0.2284,
+      "conv_r2": 0.9624,
+      "improvement": 83.8433
+    },
+    "Autumn": {
+      "label": "Autumn",
+      "n": 301,
+      "hres_mae": 2.7031,
+      "conv_mae": 0.3252,
+      "hres_r2": -0.7688,
+      "conv_r2": 0.9705,
+      "improvement": 87.9702
+    }
+  },
+  "test_only": {
+    "Winter": {
+      "label": "Winter",
+      "n": 744,
+      "hres_mae": 2.8447,
+      "conv_mae": 0.2913,
+      "hres_r2": -0.285,
+      "conv_r2": 0.9835,
+      "improvement": 89.7599
+    },
+    "Autumn": {
+      "label": "Autumn",
+      "n": 570,
+      "hres_mae": 3.0115,
+      "conv_mae": 0.2942,
+      "hres_r2": -0.4795,
+      "conv_r2": 0.9814,
+      "improvement": 90.23
+    }
+  },
+  "full_year": {
+    "Winter": {
+      "label": "Winter",
+      "n": 2154,
+      "hres_mae": 2.7102,
+      "conv_mae": 0.2923,
+      "hres_r2": -0.2656,
+      "conv_r2": 0.9821,
+      "improvement": 89.2141
+    },
+    "Spring": {
+      "label": "Spring",
+      "n": 2208,
+      "hres_mae": 3.228,
+      "conv_mae": 0.3701,
+      "hres_r2": -0.6555,
+      "conv_r2": 0.9717,
+      "improvement": 88.5361
+    },
+    "Summer": {
+      "label": "Summer",
+      "n": 2208,
+      "hres_mae": 2.3087,
+      "conv_mae": 0.373,
+      "hres_r2": -0.2284,
+      "conv_r2": 0.9624,
+      "improvement": 83.8433
+    },
+    "Autumn": {
+      "label": "Autumn",
+      "n": 2184,
+      "hres_mae": 2.8304,
+      "conv_mae": 0.3139,
+      "hres_r2": -0.4974,
+      "conv_r2": 0.9767,
+      "improvement": 88.9103
+    }
+  }
+}
